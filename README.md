@@ -67,7 +67,7 @@ Recopilación de códigos originales diseñados para el PIC12C508 (el **PIC12F50
 ### Placa de montaje (Hardware)
 En la sección de *Releases* también se agrega el archivo Gerber (`PS1.ModChip.A.100526.zip`) de la PCB custom para montar el chip en su versión superficial (SOIC-8) junto con un espacio para su condensador de desacoplo de 100nF (o 0.1uF).
 
-## Esquemas de Instalación
+## Esquemas de Instalación y agradecimientos finales
 
 A continuación se detallan los diagramas de instalación para los diferentes modelos de placa base de PlayStation 1. La mayor parte de estos esquemas son fruto del excelente trabajo de documentación/recopilación de [Quade](https://quade.co/ps1-modchip-guide/). Créditos y agradecimientos para él.
 
