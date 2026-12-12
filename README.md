@@ -1,4 +1,4 @@
-# PS1 ModChip (A)
+# PlayStation1 ModChip (A)
 
 PCB para modchips basados en el PIC12C508 (modernamente el PIC12F508), diseñado para consolas Sony PS1 Fat y Slim. Este repositorio indicará compatibilidades, esquemas de instalación (gracias a [Quade](https://quade.co/ps1-modchip-guide/)), y también proporcionará los códigos hexadecimales y el archivo Gerber de la PCB listos para fabricación.
 
